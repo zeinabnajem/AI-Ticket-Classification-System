@@ -1,0 +1,1251 @@
+ticket_text,label
+urgent: username not recognized,account_problem
+"please help, cannot login to account please fix this",account_problem
+"I need assistance, subscription payment problem thanks",billing
+urgent: cannot login to account for several hours,account_problem
+urgent: verification email not received for several hours,account_problem
+urgent: order stuck in transit please fix this,shipping
+application is very slow thanks,technical_issue
+"please help, delivery delayed thanks",shipping
+"can you check, worst experience ever please fix this",complaint
+urgent: this experience was frustrating thanks,complaint
+"Hi team, cannot reset password since yesterday",account_problem
+subscription payment problem thanks,billing
+urgent: this experience was frustrating,complaint
+"hello, forgot password as soon as possible",account_problem
+"can you check, username not recognized as soon as possible",account_problem
+"hello, application is very slow since yesterday",technical_issue
+"Hi team, website is not loading as soon as possible",technical_issue
+"Hi team, where is my order",shipping
+"hello, bug appears during checkout",technical_issue
+"I need assistance, payment confirmation missing for several hours",billing
+payment confirmation missing as soon as possible,billing
+"can you check, tracking number not working for several hours",shipping
+"Hi team, wrong item delivered and I need a solution",shipping
+"please help, wrong item delivered for several hours",shipping
+screen freezes after login please fix this,technical_issue
+"please help, where is my order and I need a solution",shipping
+"please help, cannot connect to server as soon as possible",technical_issue
+"hello, two factor authentication failed for several hours",account_problem
+"hello, unable to create account thanks",account_problem
+urgent: bug appears during checkout as soon as possible,technical_issue
+"I need assistance, worst experience ever since yesterday",complaint
+urgent: where is my order as soon as possible,shipping
+urgent: charged twice for my order for several hours,billing
+"please help, tracking number not working for several hours",shipping
+"hello, extremely unhappy with purchase since yesterday",complaint
+"I need assistance, account access denied",account_problem
+"please help, I want to file a complaint thanks",complaint
+"can you check, unsatisfied with your service since yesterday",complaint
+"can you check, order stuck in transit thanks",shipping
+username not recognized for several hours,account_problem
+"please help, where is my order since yesterday",shipping
+"Hi team, payment confirmation missing and I need a solution",billing
+"please help, unable to upload files for several hours",technical_issue
+I want to file a complaint and I need a solution,complaint
+package has not arrived since yesterday,shipping
+"please help, website is not loading since yesterday",technical_issue
+unsatisfied with your service and I need a solution,complaint
+"can you check, product quality is unacceptable for several hours",complaint
+urgent: forgot password and I need a solution,account_problem
+"can you check, package has not arrived as soon as possible",shipping
+"hello, credit card rejected thanks",billing
+"can you check, order stuck in transit for several hours",shipping
+"I need assistance, courier did not deliver package and I need a solution",shipping
+"please help, cannot complete payment",billing
+"Hi team, forgot password for several hours",account_problem
+"can you check, order stuck in transit since yesterday",shipping
+urgent: bad customer support experience since yesterday,complaint
+"please help, unable to upload files and I need a solution",technical_issue
+"can you check, package has not arrived and I need a solution",shipping
+"please help, shipping address needs update please fix this",shipping
+"hello, mobile app keeps closing and I need a solution",technical_issue
+unable to create account and I need a solution,account_problem
+"please help, this experience was frustrating for several hours",complaint
+"please help, payment failed and I need a solution",billing
+"hello, product quality is unacceptable thanks",complaint
+staff were rude and I need a solution,complaint
+"I need assistance, cannot login to account thanks",account_problem
+"I need assistance, I want to file a complaint since yesterday",complaint
+"please help, account locked and I need a solution",account_problem
+"hello, mobile app keeps closing as soon as possible",technical_issue
+"please help, bug appears during checkout as soon as possible",technical_issue
+"Hi team, tracking number not working for several hours",shipping
+"can you check, two factor authentication failed as soon as possible",account_problem
+"Hi team, profile information disappeared and I need a solution",account_problem
+urgent: payment confirmation missing please fix this,billing
+"please help, billing information is wrong please fix this",billing
+"Hi team, username not recognized since yesterday",account_problem
+"please help, payment confirmation missing please fix this",billing
+"can you check, screen freezes after login since yesterday",technical_issue
+package arrived damaged and I need a solution,shipping
+"can you check, payment confirmation missing please fix this",billing
+"Hi team, order stuck in transit please fix this",shipping
+urgent: bad customer support experience for several hours,complaint
+"can you check, package arrived damaged thanks",shipping
+"I need assistance, website is not loading please fix this",technical_issue
+"I need assistance, this experience was frustrating as soon as possible",complaint
+"can you check, unsatisfied with your service and I need a solution",complaint
+"hello, profile information disappeared and I need a solution",account_problem
+"hello, unable to create account for several hours",account_problem
+"hello, mobile app keeps closing please fix this",technical_issue
+product quality is unacceptable please fix this,complaint
+"Hi team, refund not received and I need a solution",billing
+"please help, wrong item delivered and I need a solution",shipping
+cannot complete payment since yesterday,billing
+urgent: service quality is poor please fix this,complaint
+"hello, unable to create account thanks",account_problem
+"please help, this experience was frustrating for several hours",complaint
+"can you check, invoice amount is incorrect thanks",billing
+"hello, username not recognized thanks",account_problem
+"I need assistance, very disappointed with service as soon as possible",complaint
+"can you check, cannot connect to server please fix this",technical_issue
+"I need assistance, this experience was frustrating",complaint
+"I need assistance, refund not received please fix this",billing
+package has not arrived,shipping
+staff were rude since yesterday,complaint
+"Hi team, account locked and I need a solution",account_problem
+"I need assistance, package arrived damaged thanks",shipping
+"please help, feature stopped working for several hours",technical_issue
+"please help, cannot complete payment for several hours",billing
+"I need assistance, package arrived damaged and I need a solution",shipping
+shipment status not updated thanks,shipping
+website is not loading for several hours,technical_issue
+"Hi team, credit card rejected for several hours",billing
+urgent: product quality is unacceptable and I need a solution,complaint
+"I need assistance, forgot password thanks",account_problem
+urgent: order stuck in transit,shipping
+"I need assistance, system shows error message since yesterday",technical_issue
+account locked as soon as possible,account_problem
+"Hi team, I want to file a complaint since yesterday",complaint
+"can you check, credit card rejected and I need a solution",billing
+"please help, unable to upload files please fix this",technical_issue
+website is not loading as soon as possible,technical_issue
+"Hi team, screen freezes after login thanks",technical_issue
+"Hi team, unexpected charge appeared for several hours",billing
+"hello, where is my order since yesterday",shipping
+"can you check, billing information is wrong and I need a solution",billing
+"Hi team, forgot password please fix this",account_problem
+"please help, package has not arrived as soon as possible",shipping
+"can you check, unable to upload files as soon as possible",technical_issue
+"I need assistance, cannot connect to server and I need a solution",technical_issue
+"Hi team, cannot reset password",account_problem
+"Hi team, subscription payment problem and I need a solution",billing
+"please help, application is very slow please fix this",technical_issue
+"Hi team, package arrived damaged and I need a solution",shipping
+"hello, extremely unhappy with purchase thanks",complaint
+"Hi team, account locked thanks",account_problem
+"Hi team, website is not loading thanks",technical_issue
+"Hi team, order stuck in transit for several hours",shipping
+urgent: courier did not deliver package since yesterday,shipping
+"hello, unable to upload files and I need a solution",technical_issue
+"I need assistance, forgot password for several hours",account_problem
+shipping address needs update,shipping
+"hello, I want to file a complaint please fix this",complaint
+urgent: unsatisfied with your service since yesterday,complaint
+"Hi team, bug appears during checkout thanks",technical_issue
+"Hi team, I want to file a complaint and I need a solution",complaint
+"please help, credit card rejected",billing
+"please help, product quality is unacceptable and I need a solution",complaint
+"Hi team, website is not loading",technical_issue
+"can you check, system shows error message",technical_issue
+urgent: courier did not deliver package since yesterday,shipping
+"hello, mobile app keeps closing as soon as possible",technical_issue
+credit card rejected please fix this,billing
+"hello, I want to file a complaint for several hours",complaint
+"hello, this experience was frustrating please fix this",complaint
+"can you check, very disappointed with service please fix this",complaint
+"can you check, profile information disappeared for several hours",account_problem
+"hello, unexpected charge appeared please fix this",billing
+urgent: this experience was frustrating for several hours,complaint
+"can you check, delivery delayed",shipping
+"can you check, where is my order as soon as possible",shipping
+"Hi team, unable to create account for several hours",account_problem
+urgent: profile information disappeared for several hours,account_problem
+order stuck in transit as soon as possible,shipping
+"can you check, profile information disappeared since yesterday",account_problem
+urgent: subscription payment problem and I need a solution,billing
+"I need assistance, I want to file a complaint since yesterday",complaint
+urgent: cannot complete payment thanks,billing
+"Hi team, where is my order for several hours",shipping
+"please help, billing information is wrong thanks",billing
+urgent: staff were rude for several hours,complaint
+"Hi team, staff were rude as soon as possible",complaint
+"hello, app crashes when opening and I need a solution",technical_issue
+website is not loading and I need a solution,technical_issue
+"hello, unexpected charge appeared and I need a solution",billing
+unable to upload files and I need a solution,technical_issue
+"hello, cannot reset password for several hours",account_problem
+"I need assistance, I want to file a complaint and I need a solution",complaint
+wrong item delivered please fix this,shipping
+this experience was frustrating thanks,complaint
+"can you check, service quality is poor and I need a solution",complaint
+"hello, unable to create account",account_problem
+"Hi team, billing information is wrong thanks",billing
+"can you check, payment failed for several hours",billing
+"Hi team, profile information disappeared thanks",account_problem
+"I need assistance, cannot complete payment for several hours",billing
+"Hi team, wrong item delivered as soon as possible",shipping
+"can you check, subscription payment problem",billing
+"hello, service quality is poor please fix this",complaint
+"Hi team, unable to create account please fix this",account_problem
+"hello, wrong item delivered and I need a solution",shipping
+"I need assistance, mobile app keeps closing",technical_issue
+urgent: package has not arrived for several hours,shipping
+"Hi team, cannot connect to server please fix this",technical_issue
+"hello, extremely unhappy with purchase since yesterday",complaint
+"can you check, account locked as soon as possible",account_problem
+"I need assistance, worst experience ever for several hours",complaint
+"can you check, account locked since yesterday",account_problem
+"I need assistance, I want to file a complaint and I need a solution",complaint
+"I need assistance, bug appears during checkout and I need a solution",technical_issue
+"Hi team, unexpected charge appeared for several hours",billing
+"hello, cannot login to account for several hours",account_problem
+"can you check, bug appears during checkout please fix this",technical_issue
+"please help, courier did not deliver package and I need a solution",shipping
+"I need assistance, unexpected charge appeared thanks",billing
+"I need assistance, cannot connect to server please fix this",technical_issue
+"please help, profile information disappeared please fix this",account_problem
+very disappointed with service since yesterday,complaint
+worst experience ever,complaint
+"I need assistance, cannot complete payment as soon as possible",billing
+"please help, profile information disappeared as soon as possible",account_problem
+"Hi team, website is not loading and I need a solution",technical_issue
+"Hi team, cannot connect to server for several hours",technical_issue
+I want to file a complaint as soon as possible,complaint
+two factor authentication failed thanks,account_problem
+"please help, unable to create account and I need a solution",account_problem
+profile information disappeared please fix this,account_problem
+"please help, worst experience ever please fix this",complaint
+"hello, this experience was frustrating since yesterday",complaint
+"I need assistance, delivery delayed and I need a solution",shipping
+account access denied since yesterday,account_problem
+"hello, worst experience ever thanks",complaint
+"I need assistance, billing information is wrong please fix this",billing
+this experience was frustrating,complaint
+"hello, wrong item delivered",shipping
+"hello, I want to file a complaint",complaint
+mobile app keeps closing please fix this,technical_issue
+"I need assistance, cannot reset password as soon as possible",account_problem
+"please help, wrong item delivered",shipping
+unexpected charge appeared as soon as possible,billing
+"Hi team, account access denied and I need a solution",account_problem
+"please help, mobile app keeps closing please fix this",technical_issue
+"please help, cannot connect to server thanks",technical_issue
+extremely unhappy with purchase thanks,complaint
+urgent: app crashes when opening since yesterday,technical_issue
+"can you check, cannot connect to server as soon as possible",technical_issue
+"please help, courier did not deliver package please fix this",shipping
+shipping address needs update thanks,shipping
+"Hi team, account locked please fix this",account_problem
+"I need assistance, verification email not received please fix this",account_problem
+"hello, delivery delayed for several hours",shipping
+"hello, verification email not received since yesterday",account_problem
+"hello, bad customer support experience thanks",complaint
+"hello, cannot login to account please fix this",account_problem
+urgent: cannot connect to server as soon as possible,technical_issue
+"Hi team, two factor authentication failed",account_problem
+"hello, unsatisfied with your service",complaint
+"I need assistance, where is my order since yesterday",shipping
+"hello, two factor authentication failed please fix this",account_problem
+"please help, unexpected charge appeared and I need a solution",billing
+"I need assistance, billing information is wrong",billing
+forgot password thanks,account_problem
+"please help, invoice amount is incorrect as soon as possible",billing
+"Hi team, cannot reset password and I need a solution",account_problem
+staff were rude please fix this,complaint
+"can you check, unsatisfied with your service and I need a solution",complaint
+"please help, I want to file a complaint for several hours",complaint
+"please help, account access denied",account_problem
+"I need assistance, unexpected charge appeared as soon as possible",billing
+urgent: I want to file a complaint thanks,complaint
+"hello, package has not arrived",shipping
+"hello, cannot login to account as soon as possible",account_problem
+"hello, feature stopped working since yesterday",technical_issue
+"I need assistance, invoice amount is incorrect for several hours",billing
+urgent: forgot password please fix this,account_problem
+"Hi team, account access denied since yesterday",account_problem
+"I need assistance, payment confirmation missing for several hours",billing
+"Hi team, unexpected charge appeared for several hours",billing
+"Hi team, package has not arrived and I need a solution",shipping
+"hello, profile information disappeared thanks",account_problem
+service quality is poor,complaint
+urgent: unable to create account,account_problem
+urgent: shipment status not updated as soon as possible,shipping
+"Hi team, cannot connect to server since yesterday",technical_issue
+"Hi team, shipping address needs update for several hours",shipping
+"Hi team, application is very slow and I need a solution",technical_issue
+"I need assistance, forgot password and I need a solution",account_problem
+urgent: username not recognized for several hours,account_problem
+urgent: website is not loading thanks,technical_issue
+"can you check, credit card rejected for several hours",billing
+"hello, cannot login to account",account_problem
+"hello, refund not received as soon as possible",billing
+account locked please fix this,account_problem
+"please help, extremely unhappy with purchase thanks",complaint
+"can you check, feature stopped working please fix this",technical_issue
+"please help, unable to create account since yesterday",account_problem
+"can you check, I want to file a complaint",complaint
+urgent: unsatisfied with your service thanks,complaint
+"I need assistance, invoice amount is incorrect",billing
+extremely unhappy with purchase please fix this,complaint
+shipment status not updated and I need a solution,shipping
+invoice amount is incorrect please fix this,billing
+urgent: charged twice for my order for several hours,billing
+urgent: invoice amount is incorrect thanks,billing
+"hello, I want to file a complaint for several hours",complaint
+delivery delayed,shipping
+"please help, system shows error message please fix this",technical_issue
+"please help, worst experience ever please fix this",complaint
+unexpected charge appeared for several hours,billing
+"can you check, payment confirmation missing",billing
+"hello, account access denied for several hours",account_problem
+urgent: charged twice for my order thanks,billing
+credit card rejected,billing
+urgent: shipment status not updated please fix this,shipping
+urgent: mobile app keeps closing please fix this,technical_issue
+"hello, unsatisfied with your service for several hours",complaint
+"Hi team, tracking number not working for several hours",shipping
+"I need assistance, refund not received and I need a solution",billing
+"please help, this experience was frustrating as soon as possible",complaint
+"please help, mobile app keeps closing for several hours",technical_issue
+"hello, payment failed for several hours",billing
+"I need assistance, staff were rude for several hours",complaint
+"please help, extremely unhappy with purchase for several hours",complaint
+"Hi team, username not recognized thanks",account_problem
+order stuck in transit for several hours,shipping
+"can you check, worst experience ever please fix this",complaint
+"hello, credit card rejected thanks",billing
+"please help, cannot login to account please fix this",account_problem
+"Hi team, username not recognized please fix this",account_problem
+"hello, tracking number not working and I need a solution",shipping
+"I need assistance, bad customer support experience thanks",complaint
+"I need assistance, charged twice for my order please fix this",billing
+subscription payment problem as soon as possible,billing
+"I need assistance, subscription payment problem since yesterday",billing
+urgent: credit card rejected please fix this,billing
+"Hi team, shipping address needs update",shipping
+"I need assistance, mobile app keeps closing please fix this",technical_issue
+urgent: account locked as soon as possible,account_problem
+"can you check, screen freezes after login thanks",technical_issue
+"please help, system shows error message thanks",technical_issue
+billing information is wrong since yesterday,billing
+"hello, username not recognized since yesterday",account_problem
+"hello, where is my order and I need a solution",shipping
+"I need assistance, courier did not deliver package please fix this",shipping
+"I need assistance, refund not received",billing
+"please help, mobile app keeps closing please fix this",technical_issue
+subscription payment problem thanks,billing
+"please help, bug appears during checkout please fix this",technical_issue
+urgent: shipment status not updated as soon as possible,shipping
+"can you check, I want to file a complaint as soon as possible",complaint
+unable to create account as soon as possible,account_problem
+"hello, forgot password as soon as possible",account_problem
+"hello, refund not received as soon as possible",billing
+"please help, wrong item delivered since yesterday",shipping
+"I need assistance, website is not loading as soon as possible",technical_issue
+"please help, unable to upload files please fix this",technical_issue
+urgent: system shows error message thanks,technical_issue
+"hello, website is not loading as soon as possible",technical_issue
+"hello, shipment status not updated for several hours",shipping
+wrong item delivered and I need a solution,shipping
+order stuck in transit thanks,shipping
+"I need assistance, courier did not deliver package thanks",shipping
+urgent: delivery delayed since yesterday,shipping
+"can you check, screen freezes after login thanks",technical_issue
+urgent: where is my order since yesterday,shipping
+"please help, payment confirmation missing thanks",billing
+"please help, profile information disappeared since yesterday",account_problem
+"Hi team, credit card rejected as soon as possible",billing
+"hello, bad customer support experience and I need a solution",complaint
+"hello, cannot complete payment as soon as possible",billing
+"Hi team, invoice amount is incorrect please fix this",billing
+"hello, unable to create account as soon as possible",account_problem
+"I need assistance, extremely unhappy with purchase please fix this",complaint
+tracking number not working for several hours,shipping
+"Hi team, account locked and I need a solution",account_problem
+"I need assistance, order stuck in transit please fix this",shipping
+"Hi team, unsatisfied with your service as soon as possible",complaint
+"can you check, cannot reset password for several hours",account_problem
+"hello, credit card rejected please fix this",billing
+"can you check, charged twice for my order since yesterday",billing
+"Hi team, cannot reset password thanks",account_problem
+"hello, order stuck in transit",shipping
+"Hi team, account locked since yesterday",account_problem
+"can you check, very disappointed with service as soon as possible",complaint
+"I need assistance, cannot complete payment and I need a solution",billing
+"please help, screen freezes after login",technical_issue
+"please help, forgot password for several hours",account_problem
+cannot login to account for several hours,account_problem
+"please help, package arrived damaged for several hours",shipping
+"please help, verification email not received and I need a solution",account_problem
+"please help, worst experience ever for several hours",complaint
+"can you check, forgot password thanks",account_problem
+"can you check, I want to file a complaint and I need a solution",complaint
+payment confirmation missing please fix this,billing
+"please help, refund not received since yesterday",billing
+"Hi team, mobile app keeps closing please fix this",technical_issue
+"Hi team, profile information disappeared since yesterday",account_problem
+"can you check, credit card rejected as soon as possible",billing
+urgent: mobile app keeps closing since yesterday,technical_issue
+urgent: very disappointed with service please fix this,complaint
+"I need assistance, cannot complete payment as soon as possible",billing
+"can you check, account locked please fix this",account_problem
+"I need assistance, website is not loading since yesterday",technical_issue
+"hello, website is not loading as soon as possible",technical_issue
+"hello, verification email not received for several hours",account_problem
+"can you check, delivery delayed as soon as possible",shipping
+"hello, bad customer support experience and I need a solution",complaint
+"hello, this experience was frustrating since yesterday",complaint
+"can you check, this experience was frustrating please fix this",complaint
+app crashes when opening as soon as possible,technical_issue
+"Hi team, profile information disappeared and I need a solution",account_problem
+"can you check, screen freezes after login since yesterday",technical_issue
+"I need assistance, where is my order please fix this",shipping
+urgent: invoice amount is incorrect since yesterday,billing
+urgent: bug appears during checkout since yesterday,technical_issue
+staff were rude as soon as possible,complaint
+"can you check, delivery delayed",shipping
+shipment status not updated thanks,shipping
+"hello, cannot connect to server as soon as possible",technical_issue
+"I need assistance, this experience was frustrating thanks",complaint
+"Hi team, payment confirmation missing since yesterday",billing
+"hello, website is not loading please fix this",technical_issue
+"I need assistance, account access denied and I need a solution",account_problem
+"hello, package has not arrived as soon as possible",shipping
+"can you check, account access denied",account_problem
+"can you check, screen freezes after login as soon as possible",technical_issue
+"can you check, forgot password and I need a solution",account_problem
+"I need assistance, I want to file a complaint and I need a solution",complaint
+"I need assistance, invoice amount is incorrect and I need a solution",billing
+"Hi team, cannot connect to server for several hours",technical_issue
+"can you check, payment failed",billing
+"I need assistance, service quality is poor and I need a solution",complaint
+"hello, verification email not received since yesterday",account_problem
+"can you check, subscription payment problem",billing
+urgent: unexpected charge appeared for several hours,billing
+urgent: courier did not deliver package,shipping
+"I need assistance, delivery delayed as soon as possible",shipping
+"hello, unexpected charge appeared since yesterday",billing
+"Hi team, shipping address needs update for several hours",shipping
+"I need assistance, bug appears during checkout as soon as possible",technical_issue
+"hello, unable to create account please fix this",account_problem
+shipment status not updated thanks,shipping
+"I need assistance, unable to create account thanks",account_problem
+urgent: bad customer support experience please fix this,complaint
+"I need assistance, unable to create account and I need a solution",account_problem
+"Hi team, credit card rejected",billing
+"Hi team, extremely unhappy with purchase thanks",complaint
+"can you check, worst experience ever and I need a solution",complaint
+"can you check, system shows error message and I need a solution",technical_issue
+"I need assistance, website is not loading for several hours",technical_issue
+"hello, cannot reset password thanks",account_problem
+"I need assistance, this experience was frustrating for several hours",complaint
+service quality is poor please fix this,complaint
+"can you check, verification email not received",account_problem
+"hello, very disappointed with service as soon as possible",complaint
+"can you check, unable to upload files",technical_issue
+"please help, account locked",account_problem
+"can you check, two factor authentication failed for several hours",account_problem
+urgent: payment confirmation missing as soon as possible,billing
+"can you check, charged twice for my order please fix this",billing
+"I need assistance, payment failed as soon as possible",billing
+"please help, this experience was frustrating since yesterday",complaint
+"I need assistance, extremely unhappy with purchase thanks",complaint
+"Hi team, shipment status not updated thanks",shipping
+"can you check, bad customer support experience",complaint
+"I need assistance, verification email not received for several hours",account_problem
+"please help, application is very slow for several hours",technical_issue
+"Hi team, order stuck in transit and I need a solution",shipping
+"please help, cannot connect to server thanks",technical_issue
+"I need assistance, subscription payment problem for several hours",billing
+"can you check, this experience was frustrating as soon as possible",complaint
+urgent: package arrived damaged thanks,shipping
+"please help, delivery delayed",shipping
+"Hi team, very disappointed with service",complaint
+urgent: website is not loading thanks,technical_issue
+"can you check, package has not arrived as soon as possible",shipping
+"I need assistance, unable to upload files as soon as possible",technical_issue
+delivery delayed as soon as possible,shipping
+"hello, profile information disappeared as soon as possible",account_problem
+"I need assistance, refund not received since yesterday",billing
+"Hi team, app crashes when opening as soon as possible",technical_issue
+"please help, package arrived damaged thanks",shipping
+"can you check, credit card rejected for several hours",billing
+"can you check, I want to file a complaint thanks",complaint
+"can you check, where is my order thanks",shipping
+"hello, payment confirmation missing as soon as possible",billing
+"hello, cannot connect to server for several hours",technical_issue
+order stuck in transit for several hours,shipping
+"please help, order stuck in transit please fix this",shipping
+"Hi team, app crashes when opening for several hours",technical_issue
+urgent: feature stopped working for several hours,technical_issue
+"I need assistance, courier did not deliver package thanks",shipping
+"please help, where is my order as soon as possible",shipping
+"can you check, username not recognized since yesterday",account_problem
+urgent: verification email not received,account_problem
+"Hi team, app crashes when opening thanks",technical_issue
+"Hi team, screen freezes after login",technical_issue
+"can you check, I want to file a complaint thanks",complaint
+urgent: package arrived damaged please fix this,shipping
+"I need assistance, unexpected charge appeared since yesterday",billing
+"Hi team, app crashes when opening for several hours",technical_issue
+unsatisfied with your service please fix this,complaint
+"can you check, app crashes when opening and I need a solution",technical_issue
+"please help, feature stopped working since yesterday",technical_issue
+payment confirmation missing,billing
+"hello, cannot complete payment as soon as possible",billing
+refund not received thanks,billing
+cannot complete payment for several hours,billing
+"please help, subscription payment problem please fix this",billing
+"hello, tracking number not working since yesterday",shipping
+"Hi team, bug appears during checkout and I need a solution",technical_issue
+"I need assistance, payment confirmation missing since yesterday",billing
+"please help, account locked",account_problem
+urgent: staff were rude and I need a solution,complaint
+"hello, extremely unhappy with purchase since yesterday",complaint
+"can you check, shipment status not updated since yesterday",shipping
+website is not loading for several hours,technical_issue
+"I need assistance, product quality is unacceptable as soon as possible",complaint
+"can you check, extremely unhappy with purchase and I need a solution",complaint
+"I need assistance, unsatisfied with your service since yesterday",complaint
+"can you check, billing information is wrong please fix this",billing
+"I need assistance, tracking number not working please fix this",shipping
+urgent: I want to file a complaint as soon as possible,complaint
+"please help, billing information is wrong since yesterday",billing
+"can you check, credit card rejected thanks",billing
+"please help, website is not loading please fix this",technical_issue
+"can you check, two factor authentication failed since yesterday",account_problem
+"hello, bug appears during checkout since yesterday",technical_issue
+"I need assistance, subscription payment problem for several hours",billing
+"please help, payment failed for several hours",billing
+"hello, bad customer support experience thanks",complaint
+"I need assistance, unable to create account",account_problem
+"hello, system shows error message",technical_issue
+"hello, two factor authentication failed as soon as possible",account_problem
+I want to file a complaint and I need a solution,complaint
+subscription payment problem and I need a solution,billing
+"can you check, where is my order as soon as possible",shipping
+"can you check, cannot connect to server since yesterday",technical_issue
+urgent: cannot connect to server since yesterday,technical_issue
+"Hi team, order stuck in transit as soon as possible",shipping
+"hello, bad customer support experience for several hours",complaint
+urgent: shipping address needs update thanks,shipping
+urgent: where is my order and I need a solution,shipping
+"can you check, unsatisfied with your service thanks",complaint
+"please help, website is not loading for several hours",technical_issue
+"please help, bad customer support experience as soon as possible",complaint
+"please help, courier did not deliver package",shipping
+feature stopped working and I need a solution,technical_issue
+urgent: service quality is poor as soon as possible,complaint
+urgent: this experience was frustrating thanks,complaint
+"Hi team, product quality is unacceptable thanks",complaint
+"please help, very disappointed with service please fix this",complaint
+package arrived damaged please fix this,shipping
+"Hi team, profile information disappeared and I need a solution",account_problem
+urgent: application is very slow since yesterday,technical_issue
+"can you check, unexpected charge appeared and I need a solution",billing
+shipment status not updated and I need a solution,shipping
+"Hi team, billing information is wrong thanks",billing
+urgent: courier did not deliver package please fix this,shipping
+"Hi team, wrong item delivered since yesterday",shipping
+urgent: refund not received thanks,billing
+"hello, account locked for several hours",account_problem
+"please help, refund not received since yesterday",billing
+charged twice for my order thanks,billing
+order stuck in transit since yesterday,shipping
+urgent: package arrived damaged thanks,shipping
+"hello, I want to file a complaint",complaint
+payment failed and I need a solution,billing
+invoice amount is incorrect as soon as possible,billing
+urgent: I want to file a complaint,complaint
+"I need assistance, screen freezes after login since yesterday",technical_issue
+"Hi team, package arrived damaged as soon as possible",shipping
+"hello, unexpected charge appeared as soon as possible",billing
+"please help, very disappointed with service since yesterday",complaint
+"I need assistance, unexpected charge appeared",billing
+unsatisfied with your service please fix this,complaint
+urgent: feature stopped working as soon as possible,technical_issue
+"I need assistance, verification email not received and I need a solution",account_problem
+"please help, cannot login to account as soon as possible",account_problem
+"I need assistance, cannot reset password and I need a solution",account_problem
+"can you check, screen freezes after login thanks",technical_issue
+urgent: refund not received,billing
+urgent: mobile app keeps closing,technical_issue
+urgent: unexpected charge appeared thanks,billing
+"can you check, this experience was frustrating as soon as possible",complaint
+"I need assistance, application is very slow as soon as possible",technical_issue
+"hello, two factor authentication failed please fix this",account_problem
+"hello, website is not loading please fix this",technical_issue
+urgent: cannot complete payment,billing
+urgent: two factor authentication failed as soon as possible,account_problem
+"Hi team, unable to upload files for several hours",technical_issue
+"hello, package has not arrived please fix this",shipping
+"hello, verification email not received for several hours",account_problem
+"can you check, cannot reset password and I need a solution",account_problem
+"can you check, forgot password and I need a solution",account_problem
+urgent: bug appears during checkout,technical_issue
+"hello, unable to create account",account_problem
+where is my order and I need a solution,shipping
+where is my order for several hours,shipping
+"I need assistance, unable to create account as soon as possible",account_problem
+"I need assistance, verification email not received for several hours",account_problem
+urgent: cannot connect to server as soon as possible,technical_issue
+"can you check, account access denied please fix this",account_problem
+"please help, tracking number not working please fix this",shipping
+"I need assistance, shipping address needs update since yesterday",shipping
+shipping address needs update thanks,shipping
+"hello, unexpected charge appeared please fix this",billing
+"please help, application is very slow please fix this",technical_issue
+"I need assistance, forgot password as soon as possible",account_problem
+"can you check, package arrived damaged please fix this",shipping
+urgent: order stuck in transit as soon as possible,shipping
+"I need assistance, mobile app keeps closing please fix this",technical_issue
+"please help, I want to file a complaint and I need a solution",complaint
+"I need assistance, invoice amount is incorrect",billing
+"I need assistance, verification email not received thanks",account_problem
+"hello, account access denied",account_problem
+urgent: cannot reset password thanks,account_problem
+"hello, application is very slow for several hours",technical_issue
+account access denied and I need a solution,account_problem
+urgent: I want to file a complaint since yesterday,complaint
+"hello, staff were rude since yesterday",complaint
+"I need assistance, subscription payment problem as soon as possible",billing
+"I need assistance, system shows error message since yesterday",technical_issue
+cannot connect to server,technical_issue
+"Hi team, tracking number not working since yesterday",shipping
+"can you check, shipping address needs update and I need a solution",shipping
+"I need assistance, service quality is poor for several hours",complaint
+tracking number not working please fix this,shipping
+urgent: tracking number not working and I need a solution,shipping
+"I need assistance, shipping address needs update since yesterday",shipping
+"Hi team, payment confirmation missing",billing
+"Hi team, profile information disappeared since yesterday",account_problem
+"please help, mobile app keeps closing thanks",technical_issue
+"can you check, profile information disappeared as soon as possible",account_problem
+"Hi team, payment confirmation missing and I need a solution",billing
+feature stopped working thanks,technical_issue
+"can you check, website is not loading as soon as possible",technical_issue
+"please help, credit card rejected and I need a solution",billing
+"please help, payment failed for several hours",billing
+"hello, shipping address needs update as soon as possible",shipping
+"I need assistance, courier did not deliver package since yesterday",shipping
+username not recognized thanks,account_problem
+invoice amount is incorrect since yesterday,billing
+"can you check, payment confirmation missing for several hours",billing
+profile information disappeared for several hours,account_problem
+"hello, cannot complete payment as soon as possible",billing
+"Hi team, refund not received for several hours",billing
+verification email not received thanks,account_problem
+"I need assistance, product quality is unacceptable please fix this",complaint
+urgent: forgot password as soon as possible,account_problem
+"hello, verification email not received as soon as possible",account_problem
+"please help, this experience was frustrating please fix this",complaint
+"I need assistance, cannot connect to server thanks",technical_issue
+"can you check, unsatisfied with your service please fix this",complaint
+"please help, courier did not deliver package and I need a solution",shipping
+"can you check, where is my order as soon as possible",shipping
+"Hi team, account access denied since yesterday",account_problem
+screen freezes after login as soon as possible,technical_issue
+"Hi team, screen freezes after login please fix this",technical_issue
+"please help, I want to file a complaint thanks",complaint
+urgent: two factor authentication failed since yesterday,account_problem
+"Hi team, cannot complete payment and I need a solution",billing
+"I need assistance, cannot reset password as soon as possible",account_problem
+urgent: billing information is wrong,billing
+urgent: wrong item delivered and I need a solution,shipping
+"I need assistance, unable to create account thanks",account_problem
+urgent: account access denied thanks,account_problem
+urgent: account locked since yesterday,account_problem
+"Hi team, application is very slow thanks",technical_issue
+"hello, screen freezes after login",technical_issue
+"Hi team, payment failed as soon as possible",billing
+"hello, product quality is unacceptable and I need a solution",complaint
+payment confirmation missing as soon as possible,billing
+I want to file a complaint thanks,complaint
+"please help, cannot connect to server please fix this",technical_issue
+payment confirmation missing thanks,billing
+"please help, cannot connect to server",technical_issue
+"hello, worst experience ever please fix this",complaint
+"Hi team, billing information is wrong and I need a solution",billing
+urgent: tracking number not working,shipping
+"can you check, order stuck in transit for several hours",shipping
+"please help, charged twice for my order thanks",billing
+"I need assistance, charged twice for my order",billing
+"please help, shipping address needs update",shipping
+"hello, service quality is poor for several hours",complaint
+"can you check, bug appears during checkout",technical_issue
+"please help, credit card rejected please fix this",billing
+"please help, system shows error message please fix this",technical_issue
+"I need assistance, cannot connect to server",technical_issue
+staff were rude as soon as possible,complaint
+"Hi team, staff were rude please fix this",complaint
+"please help, application is very slow for several hours",technical_issue
+"please help, refund not received as soon as possible",billing
+"please help, unsatisfied with your service for several hours",complaint
+"please help, account access denied thanks",account_problem
+"Hi team, I want to file a complaint for several hours",complaint
+"hello, website is not loading please fix this",technical_issue
+"Hi team, wrong item delivered",shipping
+"hello, where is my order please fix this",shipping
+I want to file a complaint thanks,complaint
+urgent: forgot password as soon as possible,account_problem
+tracking number not working as soon as possible,shipping
+"hello, profile information disappeared for several hours",account_problem
+"can you check, account access denied thanks",account_problem
+urgent: courier did not deliver package as soon as possible,shipping
+"please help, staff were rude for several hours",complaint
+"I need assistance, screen freezes after login and I need a solution",technical_issue
+"please help, package arrived damaged please fix this",shipping
+"can you check, mobile app keeps closing for several hours",technical_issue
+"can you check, order stuck in transit as soon as possible",shipping
+"Hi team, courier did not deliver package and I need a solution",shipping
+website is not loading thanks,technical_issue
+urgent: mobile app keeps closing please fix this,technical_issue
+"I need assistance, website is not loading thanks",technical_issue
+"can you check, invoice amount is incorrect for several hours",billing
+"Hi team, feature stopped working please fix this",technical_issue
+billing information is wrong since yesterday,billing
+"hello, two factor authentication failed and I need a solution",account_problem
+"hello, worst experience ever and I need a solution",complaint
+"I need assistance, where is my order for several hours",shipping
+"hello, very disappointed with service please fix this",complaint
+"can you check, system shows error message please fix this",technical_issue
+"hello, bad customer support experience thanks",complaint
+urgent: billing information is wrong thanks,billing
+urgent: credit card rejected and I need a solution,billing
+"Hi team, username not recognized as soon as possible",account_problem
+"Hi team, system shows error message please fix this",technical_issue
+urgent: cannot login to account thanks,account_problem
+"I need assistance, charged twice for my order",billing
+"please help, cannot complete payment please fix this",billing
+urgent: order stuck in transit and I need a solution,shipping
+"please help, bug appears during checkout",technical_issue
+website is not loading as soon as possible,technical_issue
+"hello, this experience was frustrating since yesterday",complaint
+"I need assistance, very disappointed with service and I need a solution",complaint
+"I need assistance, feature stopped working please fix this",technical_issue
+"I need assistance, staff were rude since yesterday",complaint
+service quality is poor please fix this,complaint
+urgent: cannot reset password,account_problem
+"I need assistance, package has not arrived please fix this",shipping
+urgent: account locked as soon as possible,account_problem
+"please help, delivery delayed",shipping
+"Hi team, cannot connect to server as soon as possible",technical_issue
+"can you check, wrong item delivered for several hours",shipping
+"can you check, extremely unhappy with purchase for several hours",complaint
+refund not received,billing
+urgent: invoice amount is incorrect please fix this,billing
+"I need assistance, invoice amount is incorrect thanks",billing
+cannot connect to server for several hours,technical_issue
+"hello, refund not received",billing
+"I need assistance, this experience was frustrating thanks",complaint
+"hello, system shows error message and I need a solution",technical_issue
+urgent: payment failed please fix this,billing
+"please help, subscription payment problem",billing
+credit card rejected since yesterday,billing
+I want to file a complaint since yesterday,complaint
+"hello, unsatisfied with your service please fix this",complaint
+"please help, cannot connect to server as soon as possible",technical_issue
+courier did not deliver package for several hours,shipping
+"I need assistance, worst experience ever since yesterday",complaint
+"please help, product quality is unacceptable as soon as possible",complaint
+urgent: application is very slow since yesterday,technical_issue
+feature stopped working since yesterday,technical_issue
+urgent: package arrived damaged and I need a solution,shipping
+"please help, system shows error message since yesterday",technical_issue
+urgent: shipping address needs update,shipping
+"hello, very disappointed with service and I need a solution",complaint
+"can you check, bad customer support experience",complaint
+"Hi team, very disappointed with service",complaint
+"Hi team, package has not arrived please fix this",shipping
+urgent: service quality is poor since yesterday,complaint
+urgent: refund not received and I need a solution,billing
+urgent: invoice amount is incorrect,billing
+urgent: bad customer support experience and I need a solution,complaint
+urgent: package arrived damaged as soon as possible,shipping
+urgent: bug appears during checkout and I need a solution,technical_issue
+"I need assistance, screen freezes after login for several hours",technical_issue
+"Hi team, two factor authentication failed please fix this",account_problem
+"hello, subscription payment problem",billing
+very disappointed with service since yesterday,complaint
+"please help, cannot login to account thanks",account_problem
+"can you check, verification email not received please fix this",account_problem
+"I need assistance, unable to upload files since yesterday",technical_issue
+"can you check, payment failed as soon as possible",billing
+two factor authentication failed since yesterday,account_problem
+"can you check, website is not loading since yesterday",technical_issue
+cannot reset password please fix this,account_problem
+app crashes when opening please fix this,technical_issue
+"I need assistance, unable to create account for several hours",account_problem
+"please help, app crashes when opening",technical_issue
+"I need assistance, shipping address needs update and I need a solution",shipping
+"can you check, payment failed please fix this",billing
+"hello, package has not arrived for several hours",shipping
+"please help, username not recognized thanks",account_problem
+"I need assistance, billing information is wrong for several hours",billing
+"please help, cannot login to account for several hours",account_problem
+urgent: cannot connect to server for several hours,technical_issue
+"can you check, mobile app keeps closing for several hours",technical_issue
+"I need assistance, application is very slow as soon as possible",technical_issue
+"please help, bad customer support experience thanks",complaint
+"can you check, cannot login to account for several hours",account_problem
+product quality is unacceptable since yesterday,complaint
+staff were rude since yesterday,complaint
+"can you check, cannot reset password since yesterday",account_problem
+urgent: courier did not deliver package thanks,shipping
+"I need assistance, feature stopped working",technical_issue
+"I need assistance, forgot password please fix this",account_problem
+"can you check, screen freezes after login please fix this",technical_issue
+"please help, product quality is unacceptable and I need a solution",complaint
+"I need assistance, invoice amount is incorrect please fix this",billing
+"Hi team, account locked since yesterday",account_problem
+"hello, very disappointed with service for several hours",complaint
+urgent: refund not received as soon as possible,billing
+"I need assistance, courier did not deliver package for several hours",shipping
+urgent: order stuck in transit as soon as possible,shipping
+"please help, very disappointed with service thanks",complaint
+"Hi team, order stuck in transit thanks",shipping
+"can you check, feature stopped working for several hours",technical_issue
+"Hi team, forgot password please fix this",account_problem
+profile information disappeared,account_problem
+"please help, refund not received since yesterday",billing
+"I need assistance, cannot reset password for several hours",account_problem
+"can you check, application is very slow",technical_issue
+"hello, extremely unhappy with purchase and I need a solution",complaint
+"I need assistance, refund not received and I need a solution",billing
+"can you check, mobile app keeps closing",technical_issue
+bad customer support experience and I need a solution,complaint
+"Hi team, cannot complete payment and I need a solution",billing
+"please help, courier did not deliver package for several hours",shipping
+"hello, shipment status not updated and I need a solution",shipping
+"hello, unable to create account",account_problem
+"please help, wrong item delivered thanks",shipping
+bug appears during checkout please fix this,technical_issue
+"can you check, delivery delayed and I need a solution",shipping
+"please help, package arrived damaged thanks",shipping
+"I need assistance, two factor authentication failed and I need a solution",account_problem
+urgent: service quality is poor thanks,complaint
+"I need assistance, product quality is unacceptable and I need a solution",complaint
+urgent: payment failed thanks,billing
+urgent: app crashes when opening for several hours,technical_issue
+"Hi team, username not recognized for several hours",account_problem
+"I need assistance, tracking number not working please fix this",shipping
+invoice amount is incorrect as soon as possible,billing
+"please help, courier did not deliver package and I need a solution",shipping
+"hello, two factor authentication failed and I need a solution",account_problem
+urgent: payment confirmation missing for several hours,billing
+product quality is unacceptable since yesterday,complaint
+"can you check, payment confirmation missing",billing
+"I need assistance, mobile app keeps closing since yesterday",technical_issue
+urgent: billing information is wrong,billing
+"please help, tracking number not working and I need a solution",shipping
+"please help, tracking number not working as soon as possible",shipping
+"can you check, payment failed for several hours",billing
+billing information is wrong and I need a solution,billing
+"Hi team, product quality is unacceptable please fix this",complaint
+"hello, credit card rejected and I need a solution",billing
+"hello, unexpected charge appeared and I need a solution",billing
+"can you check, cannot connect to server",technical_issue
+"can you check, unexpected charge appeared since yesterday",billing
+"please help, order stuck in transit as soon as possible",shipping
+forgot password thanks,account_problem
+"can you check, tracking number not working and I need a solution",shipping
+"can you check, feature stopped working thanks",technical_issue
+"can you check, extremely unhappy with purchase and I need a solution",complaint
+"can you check, feature stopped working for several hours",technical_issue
+urgent: cannot reset password thanks,account_problem
+"I need assistance, cannot login to account for several hours",account_problem
+package arrived damaged,shipping
+"I need assistance, payment confirmation missing please fix this",billing
+"please help, two factor authentication failed as soon as possible",account_problem
+bug appears during checkout please fix this,technical_issue
+"hello, where is my order for several hours",shipping
+"please help, product quality is unacceptable for several hours",complaint
+urgent: payment confirmation missing,billing
+urgent: cannot login to account thanks,account_problem
+unexpected charge appeared thanks,billing
+"can you check, product quality is unacceptable as soon as possible",complaint
+"please help, credit card rejected for several hours",billing
+"I need assistance, mobile app keeps closing thanks",technical_issue
+"can you check, I want to file a complaint and I need a solution",complaint
+"can you check, verification email not received for several hours",account_problem
+"Hi team, shipping address needs update please fix this",shipping
+"can you check, forgot password for several hours",account_problem
+"can you check, delivery delayed please fix this",shipping
+"Hi team, verification email not received please fix this",account_problem
+"please help, app crashes when opening thanks",technical_issue
+urgent: unable to upload files,technical_issue
+"Hi team, application is very slow since yesterday",technical_issue
+payment failed thanks,billing
+"can you check, subscription payment problem and I need a solution",billing
+"Hi team, subscription payment problem as soon as possible",billing
+"can you check, system shows error message as soon as possible",technical_issue
+"please help, order stuck in transit",shipping
+"can you check, shipping address needs update and I need a solution",shipping
+"can you check, shipping address needs update for several hours",shipping
+"I need assistance, shipment status not updated thanks",shipping
+"I need assistance, unable to upload files and I need a solution",technical_issue
+"please help, staff were rude since yesterday",complaint
+"please help, two factor authentication failed and I need a solution",account_problem
+"I need assistance, courier did not deliver package since yesterday",shipping
+"can you check, service quality is poor as soon as possible",complaint
+"Hi team, package arrived damaged as soon as possible",shipping
+"please help, profile information disappeared",account_problem
+"Hi team, unable to create account since yesterday",account_problem
+urgent: account locked for several hours,account_problem
+"hello, mobile app keeps closing",technical_issue
+"I need assistance, delivery delayed since yesterday",shipping
+"please help, unexpected charge appeared",billing
+urgent: app crashes when opening for several hours,technical_issue
+"hello, payment failed since yesterday",billing
+"I need assistance, worst experience ever",complaint
+"Hi team, extremely unhappy with purchase as soon as possible",complaint
+"please help, worst experience ever as soon as possible",complaint
+"I need assistance, service quality is poor",complaint
+"hello, tracking number not working please fix this",shipping
+payment confirmation missing thanks,billing
+"please help, courier did not deliver package since yesterday",shipping
+"hello, subscription payment problem thanks",billing
+"please help, shipment status not updated and I need a solution",shipping
+cannot connect to server for several hours,technical_issue
+"hello, username not recognized please fix this",account_problem
+"please help, account locked thanks",account_problem
+"Hi team, staff were rude please fix this",complaint
+invoice amount is incorrect,billing
+"can you check, system shows error message thanks",technical_issue
+"can you check, profile information disappeared and I need a solution",account_problem
+"Hi team, charged twice for my order thanks",billing
+"Hi team, unexpected charge appeared and I need a solution",billing
+"Hi team, order stuck in transit and I need a solution",shipping
+urgent: payment confirmation missing,billing
+"can you check, website is not loading please fix this",technical_issue
+shipping address needs update as soon as possible,shipping
+"can you check, feature stopped working thanks",technical_issue
+"I need assistance, tracking number not working and I need a solution",shipping
+"I need assistance, courier did not deliver package for several hours",shipping
+unexpected charge appeared for several hours,billing
+"can you check, tracking number not working please fix this",shipping
+"Hi team, wrong item delivered since yesterday",shipping
+urgent: where is my order as soon as possible,shipping
+staff were rude as soon as possible,complaint
+urgent: unexpected charge appeared since yesterday,billing
+"Hi team, bug appears during checkout please fix this",technical_issue
+"Hi team, subscription payment problem thanks",billing
+"I need assistance, bad customer support experience thanks",complaint
+"Hi team, I want to file a complaint thanks",complaint
+urgent: package has not arrived and I need a solution,shipping
+"please help, cannot login to account",account_problem
+"I need assistance, forgot password as soon as possible",account_problem
+"hello, cannot complete payment since yesterday",billing
+urgent: unsatisfied with your service,complaint
+"Hi team, system shows error message thanks",technical_issue
+system shows error message as soon as possible,technical_issue
+"hello, shipment status not updated",shipping
+"hello, staff were rude for several hours",complaint
+"Hi team, forgot password as soon as possible",account_problem
+urgent: application is very slow since yesterday,technical_issue
+"hello, mobile app keeps closing thanks",technical_issue
+urgent: screen freezes after login please fix this,technical_issue
+urgent: where is my order thanks,shipping
+"please help, account locked for several hours",account_problem
+urgent: courier did not deliver package thanks,shipping
+"please help, account locked since yesterday",account_problem
+urgent: payment confirmation missing as soon as possible,billing
+"Hi team, screen freezes after login please fix this",technical_issue
+"hello, account locked and I need a solution",account_problem
+profile information disappeared thanks,account_problem
+"can you check, billing information is wrong for several hours",billing
+app crashes when opening for several hours,technical_issue
+"Hi team, this experience was frustrating for several hours",complaint
+urgent: delivery delayed for several hours,shipping
+"can you check, website is not loading since yesterday",technical_issue
+"can you check, billing information is wrong please fix this",billing
+app crashes when opening please fix this,technical_issue
+"Hi team, cannot connect to server as soon as possible",technical_issue
+urgent: wrong item delivered and I need a solution,shipping
+"hello, cannot reset password thanks",account_problem
+"please help, product quality is unacceptable as soon as possible",complaint
+"I need assistance, unable to create account and I need a solution",account_problem
+"hello, where is my order please fix this",shipping
+"I need assistance, application is very slow",technical_issue
+profile information disappeared and I need a solution,account_problem
+"hello, username not recognized please fix this",account_problem
+urgent: account locked for several hours,account_problem
+urgent: where is my order as soon as possible,shipping
+"can you check, service quality is poor since yesterday",complaint
+"please help, two factor authentication failed",account_problem
+"can you check, verification email not received",account_problem
+"hello, charged twice for my order please fix this",billing
+"hello, unexpected charge appeared thanks",billing
+this experience was frustrating since yesterday,complaint
+"can you check, very disappointed with service thanks",complaint
+"Hi team, package has not arrived thanks",shipping
+"I need assistance, mobile app keeps closing thanks",technical_issue
+tracking number not working thanks,shipping
+urgent: cannot reset password thanks,account_problem
+"I need assistance, application is very slow and I need a solution",technical_issue
+"can you check, cannot complete payment for several hours",billing
+urgent: staff were rude,complaint
+"hello, invoice amount is incorrect please fix this",billing
+"can you check, bug appears during checkout",technical_issue
+"please help, forgot password thanks",account_problem
+urgent: service quality is poor thanks,complaint
+"I need assistance, worst experience ever as soon as possible",complaint
+"can you check, two factor authentication failed since yesterday",account_problem
+"can you check, cannot connect to server since yesterday",technical_issue
+"please help, billing information is wrong and I need a solution",billing
+unsatisfied with your service since yesterday,complaint
+"hello, I want to file a complaint thanks",complaint
+"hello, billing information is wrong for several hours",billing
+"I need assistance, tracking number not working and I need a solution",shipping
+two factor authentication failed for several hours,account_problem
+"can you check, cannot reset password as soon as possible",account_problem
+"can you check, forgot password and I need a solution",account_problem
+unexpected charge appeared since yesterday,billing
+"hello, account access denied",account_problem
+"can you check, subscription payment problem please fix this",billing
+"please help, delivery delayed for several hours",shipping
+urgent: shipping address needs update and I need a solution,shipping
+"can you check, system shows error message",technical_issue
+"hello, shipping address needs update",shipping
+"please help, application is very slow please fix this",technical_issue
+"Hi team, app crashes when opening thanks",technical_issue
+"hello, cannot complete payment for several hours",billing
+"hello, website is not loading as soon as possible",technical_issue
+"please help, screen freezes after login",technical_issue
+"please help, cannot login to account for several hours",account_problem
+"Hi team, product quality is unacceptable since yesterday",complaint
+"can you check, feature stopped working since yesterday",technical_issue
+"please help, where is my order and I need a solution",shipping
+"I need assistance, worst experience ever and I need a solution",complaint
+"Hi team, wrong item delivered since yesterday",shipping
+"Hi team, subscription payment problem since yesterday",billing
+"can you check, delivery delayed since yesterday",shipping
+subscription payment problem,billing
+"hello, cannot reset password for several hours",account_problem
+"Hi team, package has not arrived",shipping
+"hello, where is my order thanks",shipping
+"please help, I want to file a complaint thanks",complaint
+"can you check, profile information disappeared as soon as possible",account_problem
+"Hi team, forgot password and I need a solution",account_problem
+"Hi team, website is not loading since yesterday",technical_issue
+"Hi team, bad customer support experience please fix this",complaint
+"please help, very disappointed with service and I need a solution",complaint
+"can you check, subscription payment problem as soon as possible",billing
+"I need assistance, mobile app keeps closing since yesterday",technical_issue
+"hello, wrong item delivered since yesterday",shipping
+staff were rude and I need a solution,complaint
+"hello, billing information is wrong for several hours",billing
+"hello, bug appears during checkout as soon as possible",technical_issue
+"please help, verification email not received since yesterday",account_problem
+urgent: shipment status not updated as soon as possible,shipping
+urgent: unexpected charge appeared please fix this,billing
+urgent: unexpected charge appeared for several hours,billing
+"hello, profile information disappeared as soon as possible",account_problem
+"Hi team, mobile app keeps closing",technical_issue
+"hello, verification email not received since yesterday",account_problem
+"I need assistance, account access denied for several hours",account_problem
+"I need assistance, website is not loading thanks",technical_issue
+"Hi team, unsatisfied with your service for several hours",complaint
+"Hi team, forgot password as soon as possible",account_problem
+"please help, unsatisfied with your service please fix this",complaint
+"can you check, staff were rude since yesterday",complaint
+"hello, I want to file a complaint for several hours",complaint
+"Hi team, unsatisfied with your service thanks",complaint
+bad customer support experience since yesterday,complaint
+"I need assistance, invoice amount is incorrect since yesterday",billing
+"Hi team, payment confirmation missing",billing
+"can you check, unable to upload files please fix this",technical_issue
+"I need assistance, cannot connect to server for several hours",technical_issue
+"I need assistance, charged twice for my order since yesterday",billing
+"I need assistance, courier did not deliver package for several hours",shipping
+"can you check, order stuck in transit and I need a solution",shipping
+"can you check, unexpected charge appeared thanks",billing
+billing information is wrong,billing
+"can you check, account access denied as soon as possible",account_problem
+"I need assistance, wrong item delivered and I need a solution",shipping
+"I need assistance, unexpected charge appeared as soon as possible",billing
+app crashes when opening as soon as possible,technical_issue
+"Hi team, feature stopped working and I need a solution",technical_issue
+"I need assistance, charged twice for my order for several hours",billing
+"can you check, payment failed since yesterday",billing
+order stuck in transit for several hours,shipping
+"hello, payment confirmation missing for several hours",billing
+"I need assistance, account access denied please fix this",account_problem
+urgent: wrong item delivered for several hours,shipping
+urgent: cannot login to account thanks,account_problem
+urgent: unable to upload files,technical_issue
+worst experience ever and I need a solution,complaint
+urgent: website is not loading since yesterday,technical_issue
+"hello, wrong item delivered",shipping
+"Hi team, payment confirmation missing please fix this",billing
+"hello, website is not loading please fix this",technical_issue
+"Hi team, shipment status not updated thanks",shipping
+"I need assistance, product quality is unacceptable for several hours",complaint
+"hello, order stuck in transit as soon as possible",shipping
+"Hi team, app crashes when opening thanks",technical_issue
+"hello, this experience was frustrating",complaint
+"can you check, application is very slow for several hours",technical_issue
+"I need assistance, worst experience ever as soon as possible",complaint
+urgent: courier did not deliver package since yesterday,shipping
+"hello, unsatisfied with your service thanks",complaint
+"hello, unexpected charge appeared since yesterday",billing
+urgent: staff were rude,complaint
+"can you check, application is very slow and I need a solution",technical_issue
+"Hi team, courier did not deliver package please fix this",shipping
+"Hi team, credit card rejected please fix this",billing
+system shows error message,technical_issue
+urgent: unable to upload files please fix this,technical_issue
+"I need assistance, application is very slow and I need a solution",technical_issue
+urgent: product quality is unacceptable thanks,complaint
+"please help, billing information is wrong since yesterday",billing
+"Hi team, cannot reset password for several hours",account_problem
+courier did not deliver package and I need a solution,shipping
+"Hi team, mobile app keeps closing",technical_issue
+"Hi team, subscription payment problem as soon as possible",billing
+"I need assistance, delivery delayed and I need a solution",shipping
+"I need assistance, system shows error message",technical_issue
+forgot password for several hours,account_problem
+urgent: forgot password since yesterday,account_problem
+mobile app keeps closing please fix this,technical_issue
+forgot password please fix this,account_problem
+urgent: unexpected charge appeared please fix this,billing
+"please help, forgot password as soon as possible",account_problem
+"Hi team, payment failed",billing
+urgent: billing information is wrong thanks,billing
+"hello, I want to file a complaint as soon as possible",complaint
+"please help, screen freezes after login since yesterday",technical_issue
+"I need assistance, tracking number not working please fix this",shipping
+product quality is unacceptable and I need a solution,complaint
+"Hi team, cannot complete payment please fix this",billing
+"I need assistance, payment failed for several hours",billing
+urgent: bug appears during checkout please fix this,technical_issue
+"hello, tracking number not working thanks",shipping
+urgent: app crashes when opening for several hours,technical_issue
+website is not loading as soon as possible,technical_issue
+"Hi team, application is very slow thanks",technical_issue
+"please help, two factor authentication failed thanks",account_problem
+shipping address needs update,shipping
+"I need assistance, charged twice for my order",billing
+"can you check, staff were rude since yesterday",complaint
+profile information disappeared and I need a solution,account_problem
+urgent: username not recognized for several hours,account_problem
+"can you check, forgot password please fix this",account_problem
+"I need assistance, username not recognized and I need a solution",account_problem
+urgent: bad customer support experience for several hours,complaint
+"I need assistance, refund not received thanks",billing
+"can you check, tracking number not working and I need a solution",shipping
+"Hi team, credit card rejected",billing
+"Hi team, package has not arrived",shipping
+"Hi team, I want to file a complaint since yesterday",complaint
+"can you check, unable to upload files and I need a solution",technical_issue
+"Hi team, two factor authentication failed and I need a solution",account_problem
+"Hi team, package has not arrived",shipping
+"I need assistance, I want to file a complaint thanks",complaint
+"please help, website is not loading since yesterday",technical_issue
+"hello, two factor authentication failed please fix this",account_problem
+"I need assistance, delivery delayed",shipping
+urgent: package arrived damaged please fix this,shipping
+"I need assistance, order stuck in transit as soon as possible",shipping
+"can you check, account access denied since yesterday",account_problem
+service quality is poor,complaint
+shipment status not updated and I need a solution,shipping
+"can you check, app crashes when opening thanks",technical_issue
+"please help, screen freezes after login please fix this",technical_issue
+urgent: courier did not deliver package and I need a solution,shipping
+package has not arrived thanks,shipping
+"Hi team, package arrived damaged and I need a solution",shipping
+"I need assistance, account access denied",account_problem
+"Hi team, billing information is wrong as soon as possible",billing
+urgent: I want to file a complaint as soon as possible,complaint
+"hello, delivery delayed for several hours",shipping
+urgent: bad customer support experience since yesterday,complaint
+"Hi team, cannot login to account please fix this",account_problem
+"Hi team, invoice amount is incorrect",billing
+"Hi team, cannot reset password for several hours",account_problem
+"please help, invoice amount is incorrect thanks",billing
+"hello, payment failed please fix this",billing
+urgent: cannot login to account and I need a solution,account_problem
+"Hi team, bad customer support experience thanks",complaint
+"I need assistance, order stuck in transit since yesterday",shipping
+payment confirmation missing please fix this,billing
+website is not loading for several hours,technical_issue
+"Hi team, service quality is poor for several hours",complaint
+two factor authentication failed for several hours,account_problem
+"I need assistance, this experience was frustrating",complaint
+urgent: forgot password as soon as possible,account_problem
+"hello, username not recognized since yesterday",account_problem
+urgent: verification email not received for several hours,account_problem
+"please help, worst experience ever and I need a solution",complaint
+bad customer support experience thanks,complaint
+"Hi team, verification email not received and I need a solution",account_problem
+"can you check, worst experience ever as soon as possible",complaint
+"I need assistance, product quality is unacceptable and I need a solution",complaint
+"I need assistance, product quality is unacceptable thanks",complaint
+"please help, mobile app keeps closing",technical_issue
+staff were rude for several hours,complaint
+invoice amount is incorrect since yesterday,billing
+"Hi team, subscription payment problem please fix this",billing
+"Hi team, charged twice for my order",billing
+"hello, package has not arrived",shipping
+"can you check, account locked please fix this",account_problem
+"can you check, refund not received and I need a solution",billing
+"Hi team, credit card rejected",billing
+bug appears during checkout since yesterday,technical_issue
+urgent: where is my order as soon as possible,shipping
+"Hi team, screen freezes after login",technical_issue
+unable to create account thanks,account_problem
+"can you check, cannot reset password",account_problem
+shipping address needs update,shipping
+"I need assistance, I want to file a complaint",complaint
+"I need assistance, cannot login to account",account_problem
+"I need assistance, account locked please fix this",account_problem
+system shows error message,technical_issue
+shipment status not updated and I need a solution,shipping
+urgent: subscription payment problem for several hours,billing
+"please help, product quality is unacceptable thanks",complaint
+package has not arrived since yesterday,shipping
+"hello, app crashes when opening please fix this",technical_issue
+"can you check, this experience was frustrating thanks",complaint
+"Hi team, package has not arrived please fix this",shipping
+"please help, service quality is poor thanks",complaint
+"can you check, verification email not received and I need a solution",account_problem
+"Hi team, screen freezes after login thanks",technical_issue
+"I need assistance, service quality is poor for several hours",complaint
+"I need assistance, feature stopped working for several hours",technical_issue
+"hello, this experience was frustrating and I need a solution",complaint
+"can you check, bad customer support experience please fix this",complaint
+urgent: staff were rude since yesterday,complaint
+"hello, staff were rude since yesterday",complaint
+"Hi team, wrong item delivered for several hours",shipping
+"hello, invoice amount is incorrect and I need a solution",billing
+"hello, account access denied please fix this",account_problem
+service quality is poor since yesterday,complaint
+billing information is wrong for several hours,billing
+"Hi team, profile information disappeared since yesterday",account_problem
+"hello, mobile app keeps closing and I need a solution",technical_issue
+"I need assistance, account access denied and I need a solution",account_problem
+"can you check, charged twice for my order thanks",billing
+"can you check, mobile app keeps closing since yesterday",technical_issue
+urgent: extremely unhappy with purchase as soon as possible,complaint
+system shows error message for several hours,technical_issue
+"please help, payment failed since yesterday",billing
+"I need assistance, extremely unhappy with purchase since yesterday",complaint
+"can you check, shipping address needs update as soon as possible",shipping
+shipment status not updated for several hours,shipping
+"I need assistance, worst experience ever and I need a solution",complaint
+"I need assistance, tracking number not working as soon as possible",shipping
+"I need assistance, service quality is poor for several hours",complaint
+this experience was frustrating as soon as possible,complaint
+"Hi team, product quality is unacceptable for several hours",complaint
+"can you check, package arrived damaged",shipping
+unexpected charge appeared as soon as possible,billing
+urgent: refund not received,billing
+"can you check, package has not arrived as soon as possible",shipping
+"can you check, website is not loading for several hours",technical_issue
+"hello, unable to create account please fix this",account_problem
+"I need assistance, feature stopped working since yesterday",technical_issue
+shipping address needs update as soon as possible,shipping
+"I need assistance, two factor authentication failed as soon as possible",account_problem
+"I need assistance, credit card rejected for several hours",billing
